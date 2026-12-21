@@ -1,0 +1,61 @@
+ESP32 S3:
+
+3V3 -> (PCM)3.3V
+4 -> (Level Shifter)Pin 2
+5 -> (PCM) BCK
+6 -> (PCM) LRC
+7 -> (PCM) OUT
+8 -> (PCM) SCK
+5V -> Power Rail
+G -> GND Rail
+
+
+PCM:
+
+FMY -> GND Rail
+MD1 -> GND Rail
+MD0 -> GND Rail
+GND -> GND Rail
+3.3V -> (ESP) 3V3
++5V -> Power Rail
+3.3V -> //
+GND -> //
+SCK -> (ESP) 8
+LRC -> (ESP) 6
+OUT -> (ESP) 7
+BCK -> (ESP) 5
+RIN -> Zone 2 Right +
+- -> Zone 2 Right -, Zone 2 Left -
+LIN -> Zone 2 Left +
+
+
+Level Shifter:
+
+Pin 1 -> GND Rail
+Pin 2 -> (ESP) 4
+Pin 3 -> (330 kOhm Resistor) Pin 1
+Pin 4 -> Power Rail
+Pin 5 -> GND Rail
+Pin 6 ->
+Pin 7 -> GND Rail
+Pin 8 -> 
+Pin 9 -> GND Rail
+Pin 10 -> Power Rail
+Pin 11 -> 
+Pin 12 -> GND Rail
+Pin 13 -> Power Rail
+Pin 14 -> Power Rail
+
+330 kOhm Resistor:
+Pin 1 -> (Level Shifter) Pin 3
+Pin 2 -> LED Data Input
+
+LED's:
+Data Input -> (330 kOhm Resistor) Pin 2
+Negative Line -> Battery Negative Terminal
+Positive Line -> Batter Positive Terminal
+
+Battery:
+Positive Terminal -> LED Positive Line, Breadboard Power Rail, Positive line Capacitor
+Negative Terminal -> LED Negative Line, Breadboard GND Rail, Negative line Capacitor
+  
